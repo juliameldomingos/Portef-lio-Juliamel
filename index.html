@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juliamel — Portfólio</title>
+  <meta name="description" content="Página pessoal profissional - mini portfólio">
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container my-5" style="max-width:var(--max-width);">
+
+    <!-- Header / Hero -->
+    <header class="hero mb-4 d-flex flex-column flex-md-row align-items-center gap-4">
+      <img src="img/avatar.jpg" alt="Foto profissional" class="avatar shadow-sm">
+
+      <div class="flex-grow-1">
+        <h1 class="h3 mb-1">Juliamel Maria Domingos</h1>
+        <p class="text-muted mb-2">Curso: Gestão da Tecnologia da Informação (GTI) — 2º semestre | Instituição: Faculdade de Tecnologia da Informação de Jahu</p>
+        <p class="mb-2">Sou estudante de Gestão da Tecnologia da Informação, com experiência em atendimento, organização administrativa e suporte operacional. Tenho facilidade em lidar com sistemas, manter registros atualizados e auxiliar nas rotinas internas do setor. Busco desenvolver minhas habilidades na área de TI enquanto aplico meus conhecimentos de forma prática e responsável.</p>
+
+        <!-- Social icons -->
+        <div class="d-flex gap-2 align-items-center">
+          <a href="#" class="btn btn-outline-dark btn-sm"><i class="bi bi-github"></i> Github</a>
+          <a href="http://linkedin.com/in/juliamel-domingos-7b180a352" class="btn btn-outline-primary btn-sm"><i class="bi bi-linkedin"></i> LinkedIn</a>
+          <button id="downloadBtn" class="btn btn-primary custom btn-sm">Baixar CV</button>
+        </div>
+      </div>
+
+      <div class="text-end ms-auto d-none d-md-block">
+        <div class="small text-muted">Disponibilidade</div>
+        <div class="fw-bold">Aberta a estágio</div>
+      </div>
+    </header>
+
+    <!-- Row with left sidebar and main content -->
+    <div class="row g-4">
+
+      <!-- Left column: summary, languages, skills -->
+      <aside class="col-12 col-lg-4">
+
+        <div class="card p-3 custom mb-3">
+          <h5 class="mb-2">Idiomas</h5>
+          <div class="mb-2">
+            <div class="d-flex justify-content-between"><small>Português</small><small>Nativo</small></div>
+            <div class="progress" style="height:10px"><div class="progress-bar" role="progressbar" style="width:100%"></div></div>
+          </div>
+          <div class="mb-2">
+            <div class="d-flex justify-content-between"><small>Inglês</small><small>Básico</small></div>
+            <div class="progress" style="height:10px"><div class="progress-bar bg-info" role="progressbar" style="width:30%"></div></div>
+          </div>
+        </div>
+
+        <div class="card p-3 custom mb-3">
+          <h5 class="mb-2">Habilidades Técnicas</h5>
+          <div class="mb-2">
+            <span class="skill-badge">Informatica Básica</span>
+            <span class="skill-badge">Pacote Office</span>
+          </div>
+        </div>
+
+        <div class="card p-3 custom">
+          <h5 class="mb-2">Contato</h5>
+          <p class="mb-1"><i class="bi bi-envelope"></i> Juliamel.domingos@fatec.sp.gov.br</p>
+          <p class="mb-1"><i class="bi bi-telephone"></i> (14) 9 9123-0641</p>
+          <a href="#contato" class="stretched-link">Enviar mensagem</a>
+        </div>
+
+      </aside>
+
+      <!-- Right column: education, courses, experience, projects -->
+      <main class="col-12 col-lg-8">
+
+        <section class="card p-3 custom mb-3">
+          <h5>Formações Acadêmicas</h5>
+          <div class="timeline mt-3">
+            <div class="timeline-item">
+              <strong>Ensino Médio — Escola Estadual Profª Ana Franco da Rocha Brando</strong>
+              <div class="small text-muted">2022 — 2024</div>
+            </div>
+            <div class="timeline-item">
+              <strong>Gestão da Tecnologia da Informação — Faculdade de Tecnologia da Informação de Jahu</strong>
+              <div class="small text-muted">Fev/2025 — Dez/2027 (2º semestre)</div>
+              <div class="mt-1">Curso superior em andamento, com desenvolvimento de competências em tecnologia, suporte administrativo em TI, organização de informações e fundamentos de sistemas computacionais.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card p-3 custom mb-3">
+          <h5>Cursos Complementares</h5>
+          <div class="row">
+            <div class="col-12 col-md-6 mb-2">
+              <div class="p-2 border rounded">
+                <strong>Assistente Administrativo — Moodle IFRS</strong>
+                <div class="small text-muted">200 horas • 2025</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 mb-2">
+              <div class="p-2 border rounded">
+                <strong>Excel na Prática — Fundação Bradesco</strong>
+                <div class="small text-muted">16 horas • 2025</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 mb-2">
+              <div class="p-2 border rounded">
+                <strong>Word Básico — Fundação Bradesco</strong>
+                <div class="small text-muted">9 horas • 2025</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card p-3 custom mb-3">
+          <h5>Estagiário</h5>
+          <div class="mt-2">
+            <strong>Instituto Nacional do Seguro Social - INSS</strong>
+            <div class="small text-muted">Jun/2025 — Atual</div>
+            <ul>
+              <li>Atuo nas áreas administrativa e de informática, realizando controle informatizado
+de manutenção, atendimento ao público e triagem. Responsável pelo manejo de
+sistemas internos, suporte administrativo e apoio às rotinas operacionais do setor</li>
+               </ul>
+          </div>
+        </section>
+
+      </main>
+
+    </div>
+
+    <!-- Contato / formulário -->
+    <section id="contato" class="card p-3 custom mt-4">
+      <h5>Contato</h5>
+      <form id="contactForm" class="row g-3 mt-2" onsubmit="return handleSubmit(event)">
+        <div class="col-md-6">
+          <label class="form-label">Nome</label>
+          <input type="text" id="cname" class="form-control" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Email</label>
+          <input type="email" id="cemail" class="form-control" required>
+        </div>
+        <div class="col-12">
+          <label class="form-label">Mensagem</label>
+          <textarea id="cmsg" class="form-control" rows="4" required></textarea>
+        </div>
+        <div class="col-12 text-end">
+          <button type="submit" class="btn btn-primary custom">Enviar</button>
+        </div>
+      </form>
+    </section>
+
+    <footer class="mt-4 text-center small text-muted">
+      Feito por Juliamel Maria Domingos — Projeto entregue para disciplina de Linguagem de Programação
+    </footer>
+
+  </div>
+
+  <!-- Modal simples para projetos -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="projectModalTitle">Projeto</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="projectModalBody">Carregando...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap + JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

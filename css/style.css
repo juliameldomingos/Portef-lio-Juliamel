@@ -1,0 +1,67 @@
+/* style.css  */
+
+:root{
+  --primary:#b050ff;
+  --accent:#e8c6ff;
+  --bg:#f7f1ff;
+  --card:#ffffff;
+  --radius:12px;
+  --max-width:1100px;
+}
+html,body{height:100%;}
+body{
+  background: linear-gradient(180deg, var(--bg), #ffffff 60%);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color:#2b1b35;
+  padding-bottom:4rem;
+}
+.hero{
+  background: linear-gradient(90deg, rgba(215, 163, 255, 0.20), rgba(240, 214, 255, 0.10));
+  border-radius: var(--radius);
+  padding:2rem;
+  box-shadow: 0 6px 18px rgba(176, 80, 255, 0.15);
+}
+.avatar{
+  width:140px;height:140px;border-radius:12px;object-fit:cover;
+  border:4px solid rgba(255,255,255,0.6);
+}
+.btn-primary.custom{
+  background: linear-gradient(90deg,var(--primary),#d18bff);
+  border:none;
+  box-shadow:0 6px 14px rgba(176, 80, 255, 0.2);
+  border-radius:10px;
+  padding:0.6rem 1.1rem;
+}
+.card.custom{
+  border-radius:14px;
+  border:1px solid rgba(176, 80, 255, 0.12);
+  background: #ffffff;
+}
+.skill-badge{
+  background:rgba(176, 80, 255, 0.12);
+  color:var(--primary);
+  border-radius:8px;
+  padding:6px 10px;
+  margin-right:6px;
+  font-weight:600;
+}
+.timeline{
+  position:relative;padding-left:1rem;
+}
+.timeline::before{
+  content:'';position:absolute;left:8px;top:0;bottom:0;width:3px;
+  background:linear-gradient(#f0d7ff,#c79fff);
+  border-radius:2px;
+}
+.timeline-item{
+  position:relative;padding:0.6rem 0 1rem 1.2rem;
+}
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1rem;
+}
+footer{opacity:0.9}
+@media (max-width:768px){
+  .avatar{width:110px;height:110px}
+}
